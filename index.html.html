@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhat Printers - Offset Printing Experts</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: linear-gradient(135deg, #e3f2fd, #fff3e0); /* Light blue to orange gradient */
+            color: #333; 
+        }
+        header { 
+            background: linear-gradient(90deg, #1976d2, #ff9800); /* Blue to orange */
+            color: white; 
+            text-align: center; 
+            padding: 30px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+        }
+        nav { 
+            background-color: #424242; 
+            padding: 15px; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+        }
+        nav a { 
+            color: #ffeb3b; /* Yellow for links */
+            margin: 0 20px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            transition: color 0.3s, transform 0.3s; 
+        }
+        nav a:hover { 
+            color: #ff5722; /* Bright orange on hover */
+            transform: scale(1.1); 
+        }
+        section { 
+            padding: 40px; 
+            max-width: 900px; 
+            margin: auto; 
+            background: white; 
+            margin-bottom: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+        }
+        .slideshow { 
+            position: relative; 
+            max-width: 100%; 
+            height: 400px; 
+            overflow: hidden; 
+            border-radius: 10px; 
+        }
+        .slide { 
+            display: none; 
+            width: 100%; 
+            height: 100%; 
+        }
+        .slide img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+        }
+        .prev, .next { 
+            position: absolute; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            background: rgba(255,152,0,0.8); 
+            color: white; 
+            border: none; 
+            padding: 10px; 
+            cursor: pointer; 
+            font-size: 18px; 
+            border-radius: 50%; 
+        }
+        .prev { left: 10px; }
+        .next { right: 10px; }
+        button { 
+            background: #1976d2; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            cursor: pointer; 
+            border-radius: 5px; 
+            transition: background 0.3s; 
+        }
+        button:hover { 
+            background: #ff9800; 
+        }
+        form input, form textarea { 
+            width: 100%; 
+            padding: 10px; 
+            margin: 10px 0; 
+            border: 1px solid #ccc; 
+            border-radius: 5px; 
+            box-sizing: border-box; 
+        }
+        #backToTop { 
+            position: fixed; 
+            bottom: 20px; 
+            right: 20px; 
+            display: none; 
+            background: #ff5722; 
+            color: white; 
+            border: none; 
+            padding: 10px; 
+            border-radius: 50%; 
+            cursor: pointer; 
+        }
+        footer { 
+            background: #424242; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Prabhat Printers</h1>
+        <p>Your Vibrant Offset Printing Partner</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Welcome to Prabhat Printers</h2>
+        <p>We deliver high-quality offset printing with precision and flair. Explore our vibrant world of inks and innovation!</p>
+        <div class="slideshow">
+            <div class="slide active">
+                <img src="https://source.unsplash.com/800x400/?printing-press" alt="Offset Printing Press">
+            </div>
+            <div class="slide">
+                <img src="https://source.unsplash.com/800x400/?colorful-prints" alt="Colorful Prints">
+            </div>
+            <div class="slide">
+                <img src="https://source.unsplash.com/800x400/?printing-machines" alt="Printing Machines">
+            </div>
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+    </section>
+    <section id="services">
+        <h2>Our Offset Printing Services</h2>
+        <ul>
+            <li><strong>High-Volume Printing:</strong> Perfect for large runs with stunning, consistent quality.</li>
+            <li><strong>Custom Materials:</strong> Vibrant paper stocks and finishes to make your prints pop.</li>
+            <li><strong>Color Accuracy:</strong> Expert CMYK matching for eye-catching results.</li>
+            <li><strong>Fast Turnaround:</strong> From design to delivery in record time.</li>
+        </ul>
+        <button onclick="alert('Get a free quote today!')">Get a Quote</button>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Prabhat Printers has been bringing color and creativity to printing for years. Our passionate team uses cutting-edge offset technology to turn your ideas into reality.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Prabhat Printers</h2>
+        <p>Email: info@prabhatprinters.com | Phone: [Your Number] | Address: [Your Address]</p>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <button id="backToTop" onclick="scrollToTop()">↑</button>
+    <footer>
+        <p>&copy; 2023 Prabhat Printers. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Slideshow functionality
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let slides = document.getElementsByClassName("slide");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1; }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+
+        function changeSlide(n) {
+            slideIndex += n - 1;
+            showSlides();
+        }
+
+        // Back to top button
+        window.onscroll = function() {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                document.getElementById("backToTop").style.display = "block";
+            } else {
+                document.getElementById("backToTop").style.display = "none";
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
